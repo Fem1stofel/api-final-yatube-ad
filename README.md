@@ -21,10 +21,10 @@ API для проекта социальной сети блогеров Yatube,
 
 Перед запуском необходимо склонировать проект:
 ```bash
-git clone git@github.com:juliana-str/api_final_yatube.git
+git clone https://github.com/Fem1stofel/api-final-yatube-ad.git
 ```
 ```
-cd api_final_yatube/
+cd api-final-yatube-ad/
 ```
 
 ---
